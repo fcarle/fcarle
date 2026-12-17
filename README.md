@@ -9,9 +9,6 @@ I'm a Swedish founder and engineer based in London. I left Google to build my ow
 | Process | What it does |
 | :--- | :--- |
 | **22N** · CTO & co-founder | Helps students find events, get tickets and decide where to go tonight. |
-| **[veckan.news](https://veckan.news)** · Founder | Helps people in Ystad find out why the road was closed this morning. |
-
-Between the two, I cover going out and getting home.
 
 ### System preferences
 
